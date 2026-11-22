@@ -1,6 +1,6 @@
 # Yassine Elkhattam
 
-Targeting Summer 2027 internships in quantitative finance and analytics.
+Targeting Summer 2027 internships in machine learning engineering and quantitative analytics.
 DU Management des Organisations (DGCI / Université de Poitiers, Cairo) and Ain Shams University, Faculty of Commerce. Expected graduation 2028.
 Deep tech research intern at ARIA Ventures (agriculture & synthetic biology).
 
@@ -17,12 +17,13 @@ documentation, its own access rules, and its own release state.
 <!-- STATUS:BEGIN -->
 | Project | What it is | State | Last commit | Access |
 |---|---|---|---|---|
-| **Janus Engine** | Prediction-market measurement study: whether an LLM has a tradeable edge over market prices after fees | **Complete** — measured, then stopped before going live | 16 Nov 2026 | private |
-| **NFL Big Data Bowl 2027** | Analytics pipeline for 10 Hz player-tracking data (Kaggle, University Track) | In progress — competition deadline 6 Jan 2027 | 16 Nov 2026 | private |
-| **Zeron Core** | B2B portfolio optimisation and scenario stress-testing middleware for Egyptian and frontier markets | In development | 11 Nov 2026 | private |
-| **PLE Agent Harness** | Agent harness for a long-horizon engineering benchmark (Google) | In progress — competition closes 5 Jan 2027 | 16 Nov 2026 | private |
-| **Qat Lab** | On-premises invoice extraction for Egyptian e-invoicing | **Alpha pilot open** | 16 Nov 2026 | private |
-| **Bermuth Vector** | Guardrail observability and attestation for autonomous AI agents | Phase 1 in progress | 11 Nov 2026 | private |
+| **Janus Engine** | Prediction-market measurement study: whether an LLM has a tradeable edge over market prices after fees | **Complete** — measured, then stopped before going live | 22 Nov 2026 | private |
+| **NFL Big Data Bowl 2027** | Analytics pipeline for 10 Hz player-tracking data (Kaggle, University Track) | In progress — competition deadline 6 Jan 2027 | 21 Nov 2026 | private |
+| **Gemma 4 Kaggle Agent** | Declarative multi-agent ADK harness for W4A16-quantized Gemma 4 on 4×L4 (Kaggle) | Submitted — competition closes 2 Dec 2026 | 22 Nov 2026 | private |
+| **Zeron Core** | B2B portfolio optimisation and scenario stress-testing middleware for Egyptian and frontier markets | v6.6.1 — in development | 21 Nov 2026 | private |
+| **PLE Agent Harness** | Agent harness for a long-horizon engineering benchmark (Google) | Submitted — competition closes 6 Jan 2027 | 18 Nov 2026 | private |
+| **Qat Lab** | On-premises invoice extraction for Egyptian e-invoicing | **Alpha pilot open** | 18 Nov 2026 | private |
+| **Bermuth Vector** | Guardrail observability and attestation for autonomous AI agents | Phase 1 in progress | 22 Nov 2026 | private |
 | **Eigenlog** | Local-first epistemic logging tool (Python, SQL, Bash) | v1 complete | 10 Nov 2026 | public |
 | **Oubliette CLI** | Audit-grade local AI coding assistant with hard secret boundaries | v1 complete | 07 Nov 2026 | public |
 <!-- STATUS:END -->
@@ -44,6 +45,12 @@ player-tracking data, built to surface linkages that box-score statistics miss.
 It ships with an explicit limitations document listing what the measurement
 cannot support — ordinal-but-not-cardinal rankings, the sampling ceiling, and
 the fact that shoulder-pad tracking is a centre-of-mass proxy.
+
+**Gemma 4 Kaggle Agent.** A declarative Google ADK harness for the `swegemma`
+bug-fixing competition: W4A16-quantized Gemma 4 on 4×L4 with vLLM tensor
+parallelism, a read-only explorer/coder context firewall, and BM25 plus
+embedding-based code localisation. Submitted; no score claimed until the
+competition closes.
 
 **Zeron Core.** A FastAPI service for non-discretionary portfolio optimisation
 under macro stress scenarios, with a tamper-evident hash-chained audit log for
@@ -93,12 +100,23 @@ decimal arithmetic, and exported as fixed-point ledgers. Alpha pilot open.
 
 ## Skills
 
-**Tools** — Python (Pandas, NumPy, SciPy, FastAPI, Pydantic, pytest) · SQL (SQLite, PostgreSQL) ·
-Rust · Git · Linux · Docker
+**Tools** — Python (Pandas, NumPy, SciPy, FastAPI, Pydantic, pytest) · SQL (SQLite + FTS5, PostgreSQL) ·
+Rust · Git · Linux · Docker · systemd · GitHub Actions
 **Analysis** — probability & statistics · financial modelling · market microstructure · calibration
-and Brier-score analysis · scenario stress-testing · time-series smoothing
-**AI/ML** — llama.cpp (GGUF) · Ollama · Groq · Gemini · multi-stage agent pipelines
+and Brier-score analysis · cluster-robust inference · scenario stress-testing · time-series smoothing
+**AI/ML** — llama.cpp (GGUF) · vLLM · Ollama · Groq · Gemini · LightGBM · statsmodels · scikit-learn ·
+Polars · Google ADK multi-agent pipelines
 **Languages** — English, French, Arabic (native) · German, Spanish (intermediate)
+
+---
+
+## Currently exploring
+
+Gated ideas, not claims: Fi-Nexus (a local EGP/GDR rate-gap terminal with dated,
+schema-validated configuration that refuses stale inputs), Qat Lab's 100-invoice
+validation gate (cohort-split field-level F1 > 0.95, not yet run), and Bermuth's
+path from attestation into parametric underwriting. Each has explicit legal, data
+or measurement preconditions before it becomes active work.
 
 ---
 
