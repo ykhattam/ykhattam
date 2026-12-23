@@ -2,7 +2,6 @@
 
 Targeting Summer 2027 internships in machine learning engineering and quantitative analytics.
 DU Management des Organisations (DGCI / Université de Poitiers, Cairo) and Ain Shams University, Faculty of Commerce. Expected graduation 2028.
-Deep tech research intern at ARIA Ventures (agriculture & synthetic biology).
 
 I work on measurement problems — does this actually work, by how much, and what
 happens if it doesn't. I keep the receipts, including when the answer is "no".
