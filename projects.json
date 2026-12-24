@@ -20,7 +20,7 @@
       "repo": "gemma4-kaggle-agent",
       "name": "Gemma 4 Kaggle Agent",
       "what": "Declarative multi-agent ADK harness for W4A16-quantized Gemma 4 on 4×L4 (Kaggle)",
-      "state": "Submitted — competition closes 2 Dec 2026"
+      "state": "Closed 2 Dec 2026 — final score 0.15 (rank 2,880)"
     },
     {
       "key": "zeron-core",
