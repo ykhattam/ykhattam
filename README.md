@@ -121,4 +121,4 @@ or measurement preconditions before it becomes active work.
 
 ## Find me
 
-[LinkedIn](https://linkedin.com/in/yassine-elkhattam) · GitHub [@ykhattam](https://github.com/ykhattam)
+[LinkedIn](https://linkedin.com/in/yassinelkhattam) · GitHub [@ykhattam](https://github.com/ykhattam)
